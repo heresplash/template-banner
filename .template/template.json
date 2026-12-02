@@ -1,0 +1,21 @@
+{
+	"name": "GDN HTML5 banner",
+	"description": "A 15-second Google Display Network banner (no loop, clickTag) played by hm05-lite; pick the size.",
+	"options": [
+		{
+			"key": "size",
+			"label": "Size",
+			"type": "select",
+			"default": "300x250",
+			"choices": [
+				{ "value": "300x250", "label": "300 × 250 (medium rectangle)" },
+				{ "value": "970x250", "label": "970 × 250 (billboard)" },
+				{ "value": "320x480", "label": "320 × 480 (mobile interstitial)" },
+				{ "value": "300x600", "label": "300 × 600 (half page)" },
+				{ "value": "320x50", "label": "320 × 50 (mobile banner)" }
+			]
+		}
+	],
+	"fill": ["README.md", "AGENTS.md"],
+	"setup": "setup.js"
+}

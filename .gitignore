@@ -1,0 +1,6 @@
+output/
+.hm05/
+.hm05-cache/
+node_modules/
+.DS_Store
+Thumbs.db
