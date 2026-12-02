@@ -7,7 +7,7 @@ A HereSplash folder project: a {{option.size}} GDN HTML5 banner.
   every file is). Prefer editing through the HereSplash editor or its MCP
   tools; hand edits of the JSON are read back when the editor's window
   gets focus.
-- Publish type is "GDN HTML5 banner": hm05-lite (SVG, no pixi.js), so no
+- Publish type is "GDN HTML5 banner": heresplash-lite (SVG, no pixi.js), so no
   player scripts, sounds or videos; keep the zipped `output/` under
   150 KB.
 - The clickTag is written by Publish (`?clickTAG=` from the ad server,

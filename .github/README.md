@@ -3,7 +3,7 @@
 ![preview](preview.png)
 
 A 15-second Google Display Network banner (clickTag, no loop) played by
-hm05-lite. **Use it from HereSplash: File › New from Template… › GDN HTML5
+heresplash-lite. **Use it from HereSplash: File › New from Template… › GDN HTML5
 banner**, pick the size (300 × 250, 970 × 250, 320 × 480, 300 × 600,
 320 × 50). The editor downloads this repository's latest commit, writes a
 new project folder and runs `.template/setup.js` for the size: the stage,

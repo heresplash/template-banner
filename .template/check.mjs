@@ -55,7 +55,7 @@ try {
 		const unzipped = join(dir, "page");
 		const root = existsSync(join(unzipped, "index.html")) ? unzipped : join(unzipped, readdirSync(unzipped)[0]);
 		const html = readFileSync(join(root, "index.html"), "utf8");
-		expect(html.includes(`content="width=${w},height=${h}"`) && html.includes("clickTag") && html.includes('id="clickArea"') && html.includes("hm05-lite"), `${size}: ad.size, clickTag, click area, hm05-lite`);
+		expect(html.includes(`content="width=${w},height=${h}"`) && html.includes("clickTag") && html.includes('id="clickArea"') && html.includes("heresplash-lite"), `${size}: ad.size, clickTag, click area, heresplash-lite`);
 		expect(!html.includes("pixi.js") && !html.includes("pixijs"), `${size}: no pixi.js`);
 		const server = createServer((req, res) => {
 			try {

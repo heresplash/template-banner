@@ -10,7 +10,7 @@ from the GDN banner template.
   change its art or its motion.
 - **Publish** (Shift+F12) writes `output/`: `index.html` with the
   `ad.size` meta, the clickTag script and a click area over the banner,
-  played by hm05-lite (no pixi.js). Zip `output/` and upload it to Google Ads.
+  played by heresplash-lite (no pixi.js). Zip `output/` and upload it to Google Ads.
 - Pictures are published at twice the size they are shown (Publish ›
   Picture size), except on the 970 × 250 billboard.
 - `assets/`: files here are published as they are and loaded from there,

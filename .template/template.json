@@ -1,6 +1,6 @@
 {
 	"name": "GDN HTML5 banner",
-	"description": "A 15-second Google Display Network banner (no loop, clickTag) played by hm05-lite; pick the size.",
+	"description": "A 15-second Google Display Network banner (no loop, clickTag) played by heresplash-lite; pick the size.",
 	"options": [
 		{
 			"key": "size",
